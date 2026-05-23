@@ -15,7 +15,7 @@ void setup() {
 
   // Welcome message
   lcd.setCursor(0, 0);
-  lcd.print("Sound Meter");
+  lcd.print("Wind Meter");
 
   delay(2000);
   lcd.clear();
@@ -47,7 +47,7 @@ void loop() {
 
   // Display on LCD
   lcd.setCursor(0, 0);
-  lcd.print("Loudness:");
+  lcd.print("Windiness:");
 
   lcd.setCursor(0, 1);
   lcd.print(loudness);
